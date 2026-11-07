@@ -1,0 +1,5 @@
+- [Home](Home)
+- [Installation and migration](Installation-and-Migration)
+- [Configuration](Configuration)
+- [Daily Rewards](Daily-Rewards)
+- [Mod compatibility](Mod-Compatibility)
