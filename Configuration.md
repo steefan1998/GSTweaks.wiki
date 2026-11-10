@@ -2,7 +2,7 @@ GSTweaks creates its main JSON configuration files on first launch. Restart the 
 
 ## Feature switches
 
-Edit `config/gstweaks/gstweaks.json`. The following switches default to `true`.
+Edit `config/gstweaks/gstweaks.json`. All switches below default to `true` except `woodenToolsOnly`.
 
 | Setting | Effect |
 | --- | --- |
@@ -15,8 +15,20 @@ Edit `config/gstweaks/gstweaks.json`. The following switches default to `true`.
 | `thaumaturgeCompat` | Enables extra material aspects and scans when Thaumaturge is installed. |
 | `tinkersOreRecipes` | Enables additional melting and casting recipes for Tinkers. |
 | `tinkersToolMaterials` | Enables extra Tinkers tool materials and their recipes. |
+| `unifyOil` | Enables [crude oil unification](Mod-Compatibility#crude-oil-unification). |
+| `woodenToolsOnly` | Enables Tinkers Hard Mode. Defaults to `false` and requires Continuum Tinker when enabled. |
 
 Existing `config/gspack-mars.json` settings for oxygen tank drops still apply.
+
+## Tinkers Hard Mode
+
+Operators can open **GSTweaks Options** with `/gstweaks options` or the FTB inventory sidebar. Use the **Tinkers Hard Mode** switch or run `/gstweaks options wooden_tools_only true`. Pass `false` to restore the recipes. The server console accepts the same commands without the leading slash.
+
+- Wooden vanilla pickaxes, axes, shovels, hoes, swords, and spears remain craftable. The recipes for stone through netherite tiers, including smithing upgrades, are removed.
+- Supported modded recipes that use these vanilla tools as ingredients accept the corresponding Continuum Tinker tools by type. For example, a vanilla shovel becomes a Tinker mattock and a vanilla spear becomes a javelin.
+- Mekanism and AllTheModium paxel recipes are disabled, including GSPack's Extended Crafting recipe for the Alloy Paxel.
+
+The switch saves to `config/gstweaks/gstweaks.json` and reloads server recipes immediately. The game or server may briefly freeze during the reload. If you remove Continuum Tinker, set `woodenToolsOnly` to `false` before starting the instance.
 
 ## Material unification
 

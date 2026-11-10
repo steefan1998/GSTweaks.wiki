@@ -4,6 +4,8 @@ Use **Minecraft 26.1.2**, **NeoForge 26.1.2.122 or later for that Minecraft vers
 
 GSTweaks can start on its own. To use GSPack’s progression recipes, use GSPack’s KubeJS setup or copy the relevant [recipe scripts](https://github.com/steefan1998/GSTweaks/tree/main/migration/kubejs/server_scripts) into a compatible KubeJS instance with the required ingredients and mods.
 
+For version 0.3, follow the [build instructions](https://github.com/steefan1998/GSTweaks#building) to produce `GSTweaks-0.3.jar`. Enable [Tinkers Hard Mode](Configuration#tinkers-hard-mode) on an instance with Continuum Tinker installed.
+
 ## Upgrade an existing GSPack world
 
 1. Stop the server or close Minecraft. Back up the instance and world.
